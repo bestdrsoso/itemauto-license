@@ -1,6 +1,6 @@
 {
  "v": 1,
- "t": 1796389489,
+ "t": 1796389797,
  "items": {
   "2C32DF": {
    "s": "auto",
@@ -43,7 +43,7 @@
    "m": 15
   },
   "AA5877": {
-   "s": "auto",
+   "s": "off",
    "exp": "",
    "m": 15
   },
@@ -92,5 +92,5 @@
   "8AC01C",
   "C0135B"
  ],
- "sig": "8cdc6951964e122d7f6866b9d972270c34460d43eb2060c9ecf0b1ebfeee09e4e566ccc8e4865a647295ec8d4a53dad12ab5847cd39ae76c6bdeb8959afba305"
+ "sig": "4c3ed61bdc2ec5ec6cde029a68f1735e741d23cabf63d38c6e32e0c5a4dfca30dfdbbb3ef7c35f09118c4a6f77339df9777c079a0162daaab764df3e2f207407"
 }
