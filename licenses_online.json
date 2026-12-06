@@ -1,6 +1,6 @@
 {
  "v": 1,
- "t": 1796390239,
+ "t": 1796598767,
  "items": {
   "CEE64E": {
    "s": "off",
@@ -84,7 +84,7 @@
   },
   "395E50": {
    "s": "auto",
-   "exp": "2026-12-08",
+   "exp": "2027-01-07",
    "m": 15
   }
  },
@@ -92,5 +92,5 @@
   "8AC01C",
   "C0135B"
  ],
- "sig": "3a7d0fbe91c16027a5755dfa260b3822317d9feae1c479f8d71bae21b5399f0df322eed4bb291c5eae1b3e2f3f1971a325ed7198c25172fa23d0c95d147a2f0b"
+ "sig": "1d4ae91c3489215848a18cae859c9084fdbe9e9d3b09224d9b68e1faa51fa199c5dc912785d30f846e737d8c2229e7edcce3619b0afc7ccadfbb9b5005fcb60e"
 }
