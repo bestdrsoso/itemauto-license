@@ -1,6 +1,6 @@
 {
  "v": 1,
- "t": 1796598767,
+ "t": 1797149043,
  "items": {
   "CEE64E": {
    "s": "off",
@@ -86,11 +86,16 @@
    "s": "auto",
    "exp": "2027-01-07",
    "m": 15
+  },
+  "1CCC8F": {
+   "s": "off",
+   "exp": "2027-01-12",
+   "m": 15
   }
  },
  "revoked": [
   "8AC01C",
   "C0135B"
  ],
- "sig": "1d4ae91c3489215848a18cae859c9084fdbe9e9d3b09224d9b68e1faa51fa199c5dc912785d30f846e737d8c2229e7edcce3619b0afc7ccadfbb9b5005fcb60e"
+ "sig": "89a8f1123f35b5361dc5239b6d996df2d65d284216121993d0f50c649ed44be3ed4baa690666f597170a783275286fca258f4700302d77b33af5135ebcd0a10e"
 }
